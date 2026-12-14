@@ -1,7 +1,7 @@
 - id: face-recognition
   name: Face Recognition Plugin
-  version: 3.0.9
-  date: 2026-12-13 22:50:54
-  path: https://github.com/Dankoman/stash-face-recognition-plugin/releases/download/3.0.9/face-recognition-3.0.9.zip
-  sha256: e2a26b6989dc9eaf08ae4a52e35b138de70c74357359ec74de1c240265ed2b7b
+  version: 3.0.10
+  date: 2026-12-14 23:24:54
+  path: https://github.com/Dankoman/stash-face-recognition-plugin/releases/download/3.0.10/face-recognition-3.0.10.zip
+  sha256: ef6c4951e93e12429a9bf9bb2241e8544d2dbd02e79e94a852518ffc36615e8d
   description: Standalone browser face recognition with packaged models and metadata through Stash
